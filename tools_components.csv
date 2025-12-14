@@ -1,0 +1,20 @@
+Component Category,Component Name,Estimated Quantity,U.P,T.P
+Core Computing,Raspberry Pi 4 Model B (4GB or 8GB),1,93900,"93,900"
+Core Computing,MicroSD Card (32GB or 64GB),1,16000,"16,000"
+Core Computing,Cooling Fan/Heatsink,1,94000,"94,000"
+Computer Vision,Pi Camera Module V2,1,7000,"7,000"
+Computer Vision,LED Ring Light,1,,0
+Computer Vision,Camera Mount,1,,0
+Mechanical,Stepper Motor (NEMA 17),1,14800,"14,800"
+Mechanical,Stepper Motor Driver (A4988/DRV8825),1,3000,"3,000"
+Mechanical,Conveyor Belt,1,,0
+Mechanical,Servo motors,1,3800,"3,800"
+Mechanical,Motor Mounts & Belts,1,,0
+Control Interface,Arduino Uno (optional),1,13000,"13,000"
+Control Interface,Relay Module (5V),1,2500,"2,500"
+Control Interface,IR Proximity Sensor,2,6000,"12,000"
+Control Interface,Power Supply (12V/5V),1,3500,"3,500"
+Miscellaneous,Wires,20,,0
+Miscellaneous,PCB Boards,3,1000,"3,000"
+Miscellaneous,Mounting Hardware,1,,0
+Estimated Total,,,,"266,500"
